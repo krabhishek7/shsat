@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSAT Math Generation Quality Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        .header .timestamp {
+            opacity: 0.9;
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+        .summary {
+            background: #f8f9fa;
+            padding: 30px;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .summary-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #dee2e6;
+        }
+        .summary-card .number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .summary-card .label {
+            color: #6c757d;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .score-card {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+        }
+        .score-card .number {
+            color: white;
+        }
+        .score-card .label {
+            color: rgba(255,255,255,0.9);
+        }
+        .issues-section {
+            padding: 30px;
+        }
+        .issues-section h2 {
+            color: #495057;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .issue-list {
+            list-style: none;
+            padding: 0;
+        }
+        .issue-list li {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #f39c12;
+        }
+        .critical-issue {
+            background: #f8d7da !important;
+            border-color: #f5c6cb !important;
+            border-left-color: #dc3545 !important;
+        }
+        .questions-section {
+            padding: 30px;
+        }
+        .question-card {
+            background: white;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        .question-header {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #dee2e6;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .question-number {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #495057;
+        }
+        .question-status {
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+        .status-passed {
+            background: #d4edda;
+            color: #155724;
+        }
+        .status-failed {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        .question-details {
+            padding: 20px;
+        }
+        .question-text {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            white-space: pre-wrap;
+        }
+        .validation-section {
+            margin: 20px 0;
+        }
+        .validation-section h4 {
+            color: #495057;
+            margin-bottom: 10px;
+        }
+        .error-item, .warning-item {
+            background: #f8f9fa;
+            border-left: 4px solid #dc3545;
+            padding: 10px 15px;
+            margin: 8px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        .warning-item {
+            border-left-color: #ffc107;
+        }
+        .collapsible {
+            cursor: pointer;
+            user-select: none;
+        }
+        .collapsible:hover {
+            background-color: #e9ecef;
+        }
+        .content {
+            display: none;
+            overflow: hidden;
+        }
+        .show {
+            display: block;
+        }
+        .toggle-icon {
+            float: right;
+            transition: transform 0.3s;
+        }
+        .rotated {
+            transform: rotate(90deg);
+        }
+        .recommendations {
+            background: #e7f3ff;
+            border: 1px solid #b3d9ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .recommendations h3 {
+            color: #0056b3;
+            margin-top: 0;
+        }
+        .recommendations ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .recommendations li {
+            margin: 8px 0;
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>[REPORT] SSAT Math Generation Quality Report</h1>
+            <div class="timestamp">Generated: 2025-08-27T16:16:26.472300</div>
+        </div>
+        
+        <div class="summary">
+            <h2>[SUMMARY] Quality Summary</h2>
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <div class="number">5</div>
+                    <div class="label">Total Questions</div>
+                </div>
+                <div class="summary-card">
+                    <div class="number">0</div>
+                    <div class="label">Passed</div>
+                </div>
+                <div class="summary-card">
+                    <div class="number">5</div>
+                    <div class="label">Failed</div>
+                </div>
+                <div class="summary-card score-card">
+                    <div class="number">0.0%</div>
+                    <div class="label">Overall Score</div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 20px; font-size: 1.2em; color: #495057;">
+                <strong>Quality Grade: F (Failing)</strong>
+            </div>
+        </div>
+
+        <div class="issues-section">
+            <h2>[ERROR] Critical Issues (27)</h2>
+            <ul class="issue-list">
+                <li class="critical-issue">Q58: Field question_number must be between 1 and 25</li>
+                <li class="critical-issue">Q58: Field options must have exactly 4 items, got 0</li>
+                <li class="critical-issue">Q58: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</li>
+                <li class="critical-issue">Q58: No options found</li>
+                <li class="critical-issue">Q58: correct_answer 'C' not found in options</li>
+                <li class="critical-issue">Q59: Field question_number must be between 1 and 25</li>
+                <li class="critical-issue">Q59: Field options must have exactly 4 items, got 0</li>
+                <li class="critical-issue">Q59: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</li>
+                <li class="critical-issue">Q59: Forbidden LaTeX pattern found: rac\{</li>
+                <li class="critical-issue">Q59: No options found</li>
+                <li class="critical-issue">Q59: correct_answer 'C' not found in options</li>
+                <li class="critical-issue">Q60: Field question_number must be between 1 and 25</li>
+                <li class="critical-issue">Q60: Field options must have exactly 4 items, got 0</li>
+                <li class="critical-issue">Q60: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</li>
+                <li class="critical-issue">Q60: No options found</li>
+                <li class="critical-issue">Q60: correct_answer 'C' not found in options</li>
+                <li class="critical-issue">Q61: Field question_number must be between 1 and 25</li>
+                <li class="critical-issue">Q61: Field options must have exactly 4 items, got 0</li>
+                <li class="critical-issue">Q61: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</li>
+                <li class="critical-issue">Q61: No options found</li>
+                <li class="critical-issue">Q61: correct_answer 'C' not found in options</li>
+                <li class="critical-issue">Q62: Field question_number must be between 1 and 25</li>
+                <li class="critical-issue">Q62: Field options must have exactly 4 items, got 0</li>
+                <li class="critical-issue">Q62: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</li>
+                <li class="critical-issue">Q62: No options found</li>
+                <li class="critical-issue">Q62: correct_answer 'C' not found in options</li>
+                <li class="critical-issue">Q62: Question uses identical context as previous question: algebra_variables</li>
+
+            </ul>
+        </div>
+
+        <div class="recommendations">
+            <h3>💡 Recommendations</h3>
+            <ul>
+                <li>Fix all critical issues before proceeding with the pipeline</li>
+                <li>Overall quality is below acceptable threshold - review generation prompts</li>
+                <li>Regenerate 5 failed questions</li>
+
+            </ul>
+        </div>
+
+        <div class="questions-section">
+            <h2>📝 Detailed Question Results</h2>
+
+            <div class="question-card">
+                <div class="question-header collapsible" onclick="toggleQuestion(this)">
+                    <div class="question-number">Question 58</div>
+                    <div class="question-status status-failed">[FAILED]</div>
+                    <span class="toggle-icon">▶</span>
+                </div>
+                <div class="content">
+                    <div class="question-details">
+
+                        <div class="validation-section">
+                            <h4>📖 Question Content</h4>
+                            <div class="question-text">N/A</div>
+                        </div>
+
+                        <div class="validation-section">
+                            <h4>[VALIDATION] Field Validation</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[OPTIONS] Option Validation</h4>
+                            <div class="error-item">[ERROR] No options found</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[EXPLANATION] Explanation Validation</h4>
+                            <div class="warning-item">[WARNING] Explanation should include a conclusion</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[ERRORS] General Errors</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                            <div class="error-item">[ERROR] No options found</div>
+                            <div class="error-item">[ERROR] correct_answer 'C' not found in options</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header collapsible" onclick="toggleQuestion(this)">
+                    <div class="question-number">Question 59</div>
+                    <div class="question-status status-failed">[FAILED]</div>
+                    <span class="toggle-icon">▶</span>
+                </div>
+                <div class="content">
+                    <div class="question-details">
+
+                        <div class="validation-section">
+                            <h4>📖 Question Content</h4>
+                            <div class="question-text">N/A</div>
+                        </div>
+
+                        <div class="validation-section">
+                            <h4>[VALIDATION] Field Validation</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[LATEX] LaTeX Formatting</h4>
+                            <div class="error-item">[ERROR] Forbidden LaTeX pattern found: rac\{</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[OPTIONS] Option Validation</h4>
+                            <div class="error-item">[ERROR] No options found</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[EXPLANATION] Explanation Validation</h4>
+                            <div class="warning-item">[WARNING] Explanation should include a conclusion</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[ERRORS] General Errors</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                            <div class="error-item">[ERROR] Forbidden LaTeX pattern found: rac\{</div>
+                            <div class="error-item">[ERROR] No options found</div>
+                            <div class="error-item">[ERROR] correct_answer 'C' not found in options</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header collapsible" onclick="toggleQuestion(this)">
+                    <div class="question-number">Question 60</div>
+                    <div class="question-status status-failed">[FAILED]</div>
+                    <span class="toggle-icon">▶</span>
+                </div>
+                <div class="content">
+                    <div class="question-details">
+
+                        <div class="validation-section">
+                            <h4>📖 Question Content</h4>
+                            <div class="question-text">N/A</div>
+                        </div>
+
+                        <div class="validation-section">
+                            <h4>[VALIDATION] Field Validation</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[OPTIONS] Option Validation</h4>
+                            <div class="error-item">[ERROR] No options found</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[EXPLANATION] Explanation Validation</h4>
+                            <div class="warning-item">[WARNING] Explanation should include a conclusion</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[ERRORS] General Errors</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                            <div class="error-item">[ERROR] No options found</div>
+                            <div class="error-item">[ERROR] correct_answer 'C' not found in options</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header collapsible" onclick="toggleQuestion(this)">
+                    <div class="question-number">Question 61</div>
+                    <div class="question-status status-failed">[FAILED]</div>
+                    <span class="toggle-icon">▶</span>
+                </div>
+                <div class="content">
+                    <div class="question-details">
+
+                        <div class="validation-section">
+                            <h4>📖 Question Content</h4>
+                            <div class="question-text">N/A</div>
+                        </div>
+
+                        <div class="validation-section">
+                            <h4>[VALIDATION] Field Validation</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[OPTIONS] Option Validation</h4>
+                            <div class="error-item">[ERROR] No options found</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[ERRORS] General Errors</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                            <div class="error-item">[ERROR] No options found</div>
+                            <div class="error-item">[ERROR] correct_answer 'C' not found in options</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header collapsible" onclick="toggleQuestion(this)">
+                    <div class="question-number">Question 62</div>
+                    <div class="question-status status-failed">[FAILED]</div>
+                    <span class="toggle-icon">▶</span>
+                </div>
+                <div class="content">
+                    <div class="question-details">
+
+                        <div class="validation-section">
+                            <h4>📖 Question Content</h4>
+                            <div class="question-text">N/A</div>
+                        </div>
+
+                        <div class="validation-section">
+                            <h4>[VALIDATION] Field Validation</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[OPTIONS] Option Validation</h4>
+                            <div class="error-item">[ERROR] No options found</div>
+                        </div>
+                        <div class="validation-section">
+                            <h4>[ERRORS] General Errors</h4>
+                            <div class="error-item">[ERROR] Field question_number must be between 1 and 25</div>
+                            <div class="error-item">[ERROR] Field options must have exactly 4 items, got 0</div>
+                            <div class="error-item">[ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'</div>
+                            <div class="error-item">[ERROR] No options found</div>
+                            <div class="error-item">[ERROR] correct_answer 'C' not found in options</div>
+                            <div class="error-item">[ERROR] Question uses identical context as previous question: algebra_variables</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <script>
+        function toggleQuestion(element) {
+            const content = element.nextElementSibling;
+            const icon = element.querySelector('.toggle-icon');
+            
+            if (content.style.display === 'block') {
+                content.style.display = 'none';
+                icon.classList.remove('rotated');
+            } else {
+                content.style.display = 'block';
+                icon.classList.add('rotated');
+            }
+        }
+        
+        // Auto-expand failed questions
+        document.addEventListener('DOMContentLoaded', function() {
+            const failedQuestions = document.querySelectorAll('.status-failed');
+            failedQuestions.forEach(function(question) {
+                const card = question.closest('.question-card');
+                const content = card.querySelector('.content');
+                const icon = card.querySelector('.toggle-icon');
+                content.style.display = 'block';
+                icon.classList.add('rotated');
+            });
+        });
+    </script>
+</body>
+</html>

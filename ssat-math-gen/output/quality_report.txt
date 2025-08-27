@@ -1,0 +1,85 @@
+============================================================
+SSAT MATH GENERATION QUALITY REPORT
+============================================================
+Generated: 2025-08-27T16:16:26.472300
+
+QUALITY SUMMARY
+--------------------
+Total Questions: 5
+Passed: 0
+Failed: 5
+Overall Score: 0.0%
+Quality Grade: F (Failing)
+
+CRITICAL ISSUES
+--------------------
+[ERROR] Q58: Field question_number must be between 1 and 25
+[ERROR] Q58: Field options must have exactly 4 items, got 0
+[ERROR] Q58: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+[ERROR] Q58: No options found
+[ERROR] Q58: correct_answer 'C' not found in options
+[ERROR] Q59: Field question_number must be between 1 and 25
+[ERROR] Q59: Field options must have exactly 4 items, got 0
+[ERROR] Q59: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+[ERROR] Q59: Forbidden LaTeX pattern found: rac\{
+[ERROR] Q59: No options found
+[ERROR] Q59: correct_answer 'C' not found in options
+[ERROR] Q60: Field question_number must be between 1 and 25
+[ERROR] Q60: Field options must have exactly 4 items, got 0
+[ERROR] Q60: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+[ERROR] Q60: No options found
+[ERROR] Q60: correct_answer 'C' not found in options
+[ERROR] Q61: Field question_number must be between 1 and 25
+[ERROR] Q61: Field options must have exactly 4 items, got 0
+[ERROR] Q61: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+[ERROR] Q61: No options found
+[ERROR] Q61: correct_answer 'C' not found in options
+[ERROR] Q62: Field question_number must be between 1 and 25
+[ERROR] Q62: Field options must have exactly 4 items, got 0
+[ERROR] Q62: Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+[ERROR] Q62: No options found
+[ERROR] Q62: correct_answer 'C' not found in options
+[ERROR] Q62: Question uses identical context as previous question: algebra_variables
+
+RECOMMENDATIONS
+--------------------
+💡 Fix all critical issues before proceeding with the pipeline
+💡 Overall quality is below acceptable threshold - review generation prompts
+💡 Regenerate 5 failed questions
+
+DETAILED RESULTS
+--------------------
+Question 58: [FAILED]
+  [ERROR] Field question_number must be between 1 and 25
+  [ERROR] Field options must have exactly 4 items, got 0
+  [ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+  [ERROR] No options found
+  [ERROR] correct_answer 'C' not found in options
+Question 59: [FAILED]
+  [ERROR] Field question_number must be between 1 and 25
+  [ERROR] Field options must have exactly 4 items, got 0
+  [ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+  [ERROR] Forbidden LaTeX pattern found: rac\{
+  [ERROR] No options found
+  [ERROR] correct_answer 'C' not found in options
+Question 60: [FAILED]
+  [ERROR] Field question_number must be between 1 and 25
+  [ERROR] Field options must have exactly 4 items, got 0
+  [ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+  [ERROR] No options found
+  [ERROR] correct_answer 'C' not found in options
+Question 61: [FAILED]
+  [ERROR] Field question_number must be between 1 and 25
+  [ERROR] Field options must have exactly 4 items, got 0
+  [ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+  [ERROR] No options found
+  [ERROR] correct_answer 'C' not found in options
+Question 62: [FAILED]
+  [ERROR] Field question_number must be between 1 and 25
+  [ERROR] Field options must have exactly 4 items, got 0
+  [ERROR] Field subject must match pattern 'Mathematics\ \(SHSAT\)', got 'Quantitative Math (SSAT Upper)'
+  [ERROR] No options found
+  [ERROR] correct_answer 'C' not found in options
+  [ERROR] Question uses identical context as previous question: algebra_variables
+
+============================================================

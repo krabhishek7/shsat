@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-08-27T16:16:21.239104",
+  "model": "gpt-4o-mini",
+  "temperature": 0.1,
+  "attempt": 1,
+  "raw_response": "{\n  \"curriculum_classification\": {\n    \"subject\": \"Quantitative Math (SSAT Upper)\",\n    \"unit\": \"Algebra\",\n    \"topic\": \"Systems of Equations\",\n    \"difficulty\": \"moderate\",\n    \"reasoning\": \"The question involves setting up and solving a system of equations based on a word problem, which is a key skill in algebra.\"\n  }\n}",
+  "response_length": 323,
+  "is_json": true
+}

@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-08-27T16:16:14.991432",
+  "model": "gpt-4o-mini",
+  "temperature": 0.1,
+  "attempt": 1,
+  "raw_response": "{\n  \"curriculum_classification\": {\n    \"subject\": \"Quantitative Math (SSAT Upper)\",\n    \"unit\": \"Percentages\",\n    \"topic\": \"Finding the whole from a percentage\",\n    \"difficulty\": \"moderate\",\n    \"reasoning\": \"The question requires understanding of percentages and solving for the total based on a given part.\"\n  }\n}",
+  "response_length": 317,
+  "is_json": true
+}

@@ -1,0 +1,39 @@
+# SSAT Math Configuration
+# Based on the original config.yaml but restructured for program flexibility
+
+# Program Identification
+program: "ssat"
+
+# Input Configuration
+input_folder: "input"
+input_file: "SSAT Test-Mini.md"
+curriculum_file: "subject-quantitative-math-ssat-upper.csv"
+
+# LLM Configuration
+llm_provider: "openai"
+model: "gpt-4o-mini"
+temperature: 0.1
+max_tokens: 8000
+save_raw_llm_responses: true
+
+# Question Format Configuration
+question_format:
+  options_count: 5  # SSAT has 5 answer options (A-E)
+  correct_answer_format: "A-E"
+
+# Pipeline Configuration
+stages:
+  - markdown_parser
+  - shadow_generation
+  - curriculum_enrichment
+  - quality_check
+  - word_export
+
+# Question Generation Configuration
+questions_per_batch: 1  # Process 1-25 questions per batch (1 = highest quality, 25 = fastest)
+last_n_questions: 4  # Limit generation to the last N questions from the input
+enforce_variation: true  # Force question variation
+
+# Output Configuration
+output_structure:
+  questions_json: "questions.json"

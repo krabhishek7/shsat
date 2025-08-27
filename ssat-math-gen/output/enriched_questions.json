@@ -1,0 +1,89 @@
+{
+  "questions": [
+    {
+      "question_number": 58,
+      "question_text": "Jada has completed 24 pages in her vocabulary workbook. This is \\(30 \\%\\) of the pages in the worlebook. How many pages are in the workbook?",
+      "options": [],
+      "correct_answer": "C",
+      "explanation": [
+        "Step 1: Let the total number of pages in the workbook be represented by x.",
+        "Step 2: According to the problem, 30% of x equals 24 pages, which can be written as 0.3x = 24.",
+        "Step 3: To find x, divide both sides by 0.3: x = 24 / 0.3 = 80. Therefore, the total number of pages in the workbook is 80."
+      ],
+      "subject": "Quantitative Math (SSAT Upper)",
+      "unit": "Algebra",
+      "topic": "Linear Equations ( variables)",
+      "difficulty": "moderate",
+      "images": [],
+      "curriculum_reasoning": ""
+    },
+    {
+      "question_number": 59,
+      "question_text": "What is the value of \\(z\\) in the equation \\(j (\\frac{z}{3}\\)-35=-10\\) ?",
+      "options": [],
+      "correct_answer": "C",
+      "explanation": [
+        "Step 1: Start with the equation j z/3 - 35 = -10.",
+        "Step 2: Add 35 to both sides: j z/3 = 25.",
+        "Step 3: Multiply both sides by 3/j to isolate z: z = 75/j."
+      ],
+      "subject": "Quantitative Math (SSAT Upper)",
+      "unit": "Algebra",
+      "topic": "Linear Equations ( variables)",
+      "difficulty": "moderate",
+      "images": [],
+      "curriculum_reasoning": ""
+    },
+    {
+      "question_number": 60,
+      "question_text": "A survey asked students whether they would like a drama club, a step team, both clubs, or neither club. The results are below:\n\n- 34 students would like a drama club.\n- 27 students would like a step team.\n- 14 students would like both.\n- 13 students would like neither.\n\nHow many students were surveyed?",
+      "options": [],
+      "correct_answer": "C",
+      "explanation": [
+        "Step 1: Let D be the number of students who want a drama club, S be the number of students who want a step team, B be the number of students who want both, and N be the number of students who want neither.",
+        "Step 2: From the problem, we have D = 34, S = 27, B = 14, and N = 13.",
+        "Step 3: The total number of students surveyed is calculated as D + S - B + N = 34 + 27 - 14 + 13 = 60."
+      ],
+      "subject": "Quantitative Math (SSAT Upper)",
+      "unit": "Algebra",
+      "topic": "Linear Equations ( variables)",
+      "difficulty": "moderate",
+      "images": [],
+      "curriculum_reasoning": ""
+    },
+    {
+      "question_number": 61,
+      "question_text": "Jayden and Bailey collect comic books. Bailey has 2 more than 3 times the number of comic books that Jayden has. They have a total of 50 comic books. How many comic books does Jayden have?",
+      "options": [],
+      "correct_answer": "C",
+      "explanation": [
+        "Step 1: Let J be the number of comic books Jayden has. Then Bailey has 3J + 2 comic books.",
+        "Step 2: The total number of comic books is given as 50, so we can set up the equation J + (3J + 2) = 50.",
+        "Step 3: Simplifying the equation gives 4J + 2 = 50, which leads to 4J = 48, and thus J = 12."
+      ],
+      "subject": "Quantitative Math (SSAT Upper)",
+      "unit": "Algebra",
+      "topic": "Linear Equations ( variables)",
+      "difficulty": "moderate",
+      "images": [],
+      "curriculum_reasoning": ""
+    },
+    {
+      "question_number": 62,
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-01.jpg?height=441&width=415&top_left_y=1746&top_left_x=1324)\nIn the figure above, MNO is an isosceles triangle with \\(\\mathrm{MN}=\\mathrm{NP}\\). What is the value of \\(x\\)",
+      "options": [],
+      "correct_answer": "C",
+      "explanation": [
+        "Step 1: Since MNO is an isosceles triangle with MN = NP, we know that the angles opposite these sides are equal. Therefore, angle M = angle N.",
+        "Step 2: The sum of the angles in triangle MNO is 180 degrees, so we can express this as angle M + angle N + angle O = 180 degrees.",
+        "Step 3: Since angle M = angle N, we can let angle M = angle N = x. Thus, we have 2x + angle O = 180 degrees. Solving for x gives us x = (180 - angle O) / 2. Given the value of angle O from the figure, we can find the exact value of x."
+      ],
+      "subject": "Quantitative Math (SSAT Upper)",
+      "unit": "Algebra",
+      "topic": "Linear Equations ( variables)",
+      "difficulty": "moderate",
+      "images": [],
+      "curriculum_reasoning": ""
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+```
+TASK: Scan the provided math questions document and extract ALL image descriptions.
+
+EXTRACTION CRITERIA:
+- Look for text patterns: "*[IMAGE DESCRIPTION: ...]" or similar markers
+- Include geometric figures, coordinate planes, graphs, diagrams, and 3D objects
+- Capture ALL dimensional specifications, labels, and coordinate points
+- Note any special formatting requirements (shading, colors, annotations)
+
+OUTPUT FORMAT:
+Question [N]: [Brief description]
+- Full image description text
+- Key elements: [list main components]
+- Measurements/coordinates: [specify all numerical values]
+```

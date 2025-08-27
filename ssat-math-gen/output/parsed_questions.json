@@ -1,0 +1,1614 @@
+{
+  "questions": [
+    {
+      "question_number": "58",
+      "question_text": "Jada has completed 24 pages in her vocabulary workbook. This is $30 \\%$ of the pages in the worlebook. How many pages are in the workbook?",
+      "has_options": false,
+      "options": [],
+      "original_format": "markdown",
+      "needs_mcq_generation": true,
+      "prompt_type": "shsat_no_mcq_generation"
+    },
+    {
+      "question_number": "59",
+      "question_text": "What is the value of $z$ in the equation $j \\frac{z}{3}-35=-10$ ?",
+      "has_options": false,
+      "options": [],
+      "original_format": "markdown",
+      "needs_mcq_generation": true,
+      "prompt_type": "shsat_no_mcq_generation"
+    },
+    {
+      "question_number": "60",
+      "question_text": "A survey asked students whether they would like a drama club, a step team, both clubs, or neither club. The results are below:\n\n- 34 students would like a drama club.\n- 27 students would like a step team.\n- 14 students would like both.\n- 13 students would like neither.\n\nHow many students were surveyed?",
+      "has_options": false,
+      "options": [],
+      "original_format": "markdown",
+      "needs_mcq_generation": true,
+      "prompt_type": "shsat_no_mcq_generation"
+    },
+    {
+      "question_number": "61",
+      "question_text": "Jayden and Bailey collect comic books. Bailey has 2 more than 3 times the number of comic books that Jayden has. They have a total of 50 comic books. How many comic books does Jayden have?",
+      "has_options": false,
+      "options": [],
+      "original_format": "markdown",
+      "needs_mcq_generation": true,
+      "prompt_type": "shsat_no_mcq_generation"
+    },
+    {
+      "question_number": "62",
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-01.jpg?height=441&width=415&top_left_y=1746&top_left_x=1324)\nIn the figure above, MNO is an isosceles triangle with $\\mathrm{MN}=\\mathrm{NP}$. What is the value of $x$",
+      "has_options": false,
+      "options": [],
+      "original_format": "markdown",
+      "needs_mcq_generation": true,
+      "prompt_type": "shsat_no_mcq_generation"
+    },
+    {
+      "question_number": "63",
+      "question_text": "A certain city garden has 64 flowers and 24 decorative shrubs planted. The garden planner wants to plant more flowers until the ratio of flowers to shrubs is $12: 1$. How many more flowers will the garden planner need?\nA. 224\nB. 264\nC. 288\nD. 312",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "224",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "264",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "288",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "312",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "64",
+      "question_text": "What is the value of $c$ in the equation $2 a+3 b+5=c$ if $a=3$ and $b=-3$ ?\nE. -7\nF. -5\nG. 1\nH. 2",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "-7",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "-5",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "1",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "2",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "65",
+      "question_text": "What is the value of $x$ if $4(6 x-x)=-10$ ?\nA. -2\nB. $-\\frac{1}{2}$\nC. 0\nD. $\\frac{1}{2}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "-2",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$-\\frac{1}{2}$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$\\frac{1}{2}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "66",
+      "question_text": "Volunteering at the library, Ji-hu can shelve 8 books in 15 minutes, working at a constant rate. Sebastian can shelve 6 books in 10 minutes, working at his own constant rate. What is the total number of books the two of them can shelve in one hour?\nE. 14\nF. 56\nG. 68\nH. 84",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "14",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "56",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "68",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "84",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "67",
+      "question_text": "Three apples cost as much as 4 pears. Three pears cost as much as 2 oranges. How many apples cost as much as 72 oranges?\nA. 36\nB. 48\nC. 64\nD. 81",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "36",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "48",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "64",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "81",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "68",
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-02.jpg?height=129&width=629&top_left_y=1844&top_left_x=1164)\nOn the number line above, points $\\mathrm{J}, \\mathrm{K}, \\mathrm{L}$, and M are integers, and $J K: K L: L M=2: 1: 3$. What is the value of KM ?\nE. 8\nF. 12\nG. 16\nH. 24",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "8",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "12",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "16",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "24",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "69",
+      "question_text": "Fran has a drawer containing 4 black T -shirts, 3 orange T -shirts, and 5 blue T -shirts. If these are the only T -shirts in the drawer and she picks one at random, what is the probability that it will not be orange?\nA. $\\frac{1}{4}$\nB. $\\frac{1}{3}$\nC. $\\frac{5}{12}$\nD. $\\frac{3}{4}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\frac{1}{4}$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$\\frac{1}{3}$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "$\\frac{5}{12}$",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$\\frac{3}{4}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "70",
+      "question_text": "If $65 \\%$ of $x$ is 130 , what is the value of $x$ ?\nE. 84.5\nF. 130\nG. 165\nH. 200",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "84.5",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "130",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "165",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "200",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "71",
+      "question_text": "PRACTICE 5K TIMES\n| Name | Fastest Time | Range |\n| :---: | :---: | :---: |\n| Krisanta | $31: 16$ | $4: 37$ |\n| Lindsey | $33: 02$ | $2: 29$ |\n| Tara | $29: 48$ | $3: 35$ |\n\n\nThree friends are preparing to run a 5 K together. They all use the same route for practice. The table above shows each friend's fastest time on the practice route and her range of times across all practice runs. What is the overall range for all three girls?\nA. $4: 38$\nB. $5: 43$\nC. 6:05\nD. 7:51",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$4: 38$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$5: 43$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "6:05",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "7:51",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "72",
+      "question_text": "After a 5 -hour flight from Newark, Harry arrived in Denver at $2: 30 \\mathrm{pm}$. If the time in Newark is 2 hours later than the time in Denver, what was the time in Newark when Harry began the flight?\nE. 10:30 am\nF. 11:30 am\nG. 12:30 pm\nH. $3: 30 \\mathrm{pm}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "10:30 am",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "11:30 am",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "12:30 pm",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$3: 30 \\mathrm{pm}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "73",
+      "question_text": "If $q$ and $r$ are integers, in which of the following equations must $q$ be positive?\nA. $q r^{2}=1$\nB. $q-r=1$\nC. $q r=1$\nD. $q^{2} r=1$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$q r^{2}=1$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$q-r=1$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "$q r=1$",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$q^{2} r=1$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "74",
+      "question_text": "FAVORITE SPORTS IN MURPHYSBORO\n![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-03.jpg?height=758&width=711&top_left_y=1398&top_left_x=1176)\n\nMurphysboro Population $=15,000$\nIn Murphysboro, how many more people choose basketball than hockey as their favorite-sport?\nE. 2,400\nF. 2,850\nG. 3,300\nH. 3,750",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "2,400",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "2,850",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "3,300",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "3,750",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "75",
+      "question_text": "A delivery service charges $\\$ 25$ per pound for making a delivery. If there is an additional $8 \\%$ sales tax, what is the cost of delivering an item that weighs $\\frac{4}{5}$ of a pound?\nA. $\\$ 20.00$\nB. $\\$ 21.60$\nC. $\\$ 22.60$\nD. $\\$ 24.00$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\$ 20.00$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$\\$ 21.60$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "$\\$ 22.60$",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$\\$ 24.00$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "76",
+      "question_text": "A rectangular mural covers a total area of 132 sq ft . If the mural is 12 feet high, what is its perimeter?\nE. 44 feet\nF. 46 feet\nG. 48 feet\nH. 88 feet",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "44 feet",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "46 feet",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "48 feet",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "88 feet",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "77",
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-04.jpg?height=298&width=577&top_left_y=1375&top_left_x=228)\nIn the figure above, what is the sum of $a+b$ ?\nA. 45\nB. 60\nC. 75\nD. 90",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "45",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "60",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "75",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "90",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "78",
+      "question_text": "How many five-digit numbers can be created using the digits $2,3,4,7,8$, and 9 without repeating any digits in that five-digit number?\nE. 20\nF. 30\nG. 720\nH. 1,296",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "20",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "30",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "720",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "1,296",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "79",
+      "question_text": "If $x=\\frac{1}{8}$, what is the value of $y$ when $\\frac{2}{x}=\\frac{y}{4}$ ?\nA. $\\frac{1}{4}$\nB. 1\nC. 4\nD. 64",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\frac{1}{4}$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "1",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "64",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "80",
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-04.jpg?height=341&width=347&top_left_y=736&top_left_x=1295)\nIn the figure above, square $A B C D$ is made up of 4 smaller, equal squares. If the perimeter of $A B C D$ is 16 , what is the sum of the perimeters of squares $I$, II, III, and IV ?\nE. 16\nF. 24\nG. 32\nH. 48",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "16",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "24",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "32",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "48",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "81",
+      "question_text": "Kimiko is filling boxes with scented soap that she made as gifts for her friends. A full box holds 24 bars of soap. If Kimiko made 200 bars of soap, how many bars will she have left over if she fills as many boxes as she can?\nA. 0\nB. 4\nC. 8\nD. 10",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "8",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "10",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "82",
+      "question_text": "A bowl contains three types of fruit: 7 apples, 8 oranges, and 3 pears. What is the probability that a piece of fruit chosen at random is not an orange?\nE. $\\frac{1}{6}$\nF. $\\frac{7}{18}$\nG. $\\frac{4}{9}$\nH. $\\frac{5}{9}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$\\frac{1}{6}$",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$\\frac{7}{18}$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$\\frac{4}{9}$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$\\frac{5}{9}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "83",
+      "question_text": "Yamila had an average score of 4 strokes on the first 6 holes of a mini-golf course. On the 7th hole, she scored 11 strokes. What was her mean score for the first 7 holes?\nA. 4\nB. 5\nC. 6\nD. 7",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "5",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "6",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "7",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "84",
+      "question_text": "In a sample of 60 ties at a local clothing store, there are 8 purple ties and 32 striped ties. Of the 8 purple ties, 5 have stripes. If a tie is selected at random from the given sample, what is the probability that both of the following are true: the tie is not purple and does not have stripes?\nE. $\\frac{1}{12}$\nF. $\\frac{1}{3}$\nG. $\\frac{5}{12}$\nH. $\\frac{9}{20}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$\\frac{1}{12}$",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$\\frac{1}{3}$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$\\frac{5}{12}$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$\\frac{9}{20}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "85",
+      "question_text": "A marker is chosen at random from a box that contains 21 black markers, 6 red markers, and 9 blue markers. What is the probability that the marker'selected is blue?\nA. $\\frac{1}{12}$\nB. $\\frac{1}{6}$\nC. $\\frac{1}{4}$\nD. $\\frac{7}{12}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\frac{1}{12}$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$\\frac{1}{6}$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "$\\frac{1}{4}$",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$\\frac{7}{12}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "86",
+      "question_text": "Mai bought 1.25 gallons of paint at $\\$ 20.00$ per gallon. If there was a $6 \\%$ sales tax, what was the total cost of the paint?\nE. $\\$ 25.00$\nF. $\\$ 26.50$\nG. $\\$ 28.20$\nH. $\\$ 31.80$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$\\$ 25.00$",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$\\$ 26.50$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$\\$ 28.20$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$\\$ 31.80$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "87",
+      "question_text": "Here are two ways to add numbers:\n\nAbe's method: Round the numbers to the nearest integer and add.\n\nBen's method: Add the numbers, then round the result to the nearest integer.\n\nWhat is the difference between Abe's method and Ben's method when adding 6.4 and 3.3 ?\nA. 0\nB. 0.7\nC. 1.0\nD. 1.7",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "0.7",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "1.0",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "1.7",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "88",
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-06.jpg?height=158&width=387&top_left_y=262&top_left_x=279)\nOn the number line above, $\\mathrm{RT}=\\frac{1}{6}$. Point S (not shown) is located between point R and point T. Which value below is a possible value for point $S$ ?\nE. $\\frac{1}{12}$\nF. $3 \\frac{1}{12}$\nG. $3 \\frac{1}{2}$\nH. $3 \\frac{11}{12}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$\\frac{1}{12}$",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$3 \\frac{1}{12}$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$3 \\frac{1}{2}$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$3 \\frac{11}{12}$",
+          "is_correct": false
+        },
+        {
+          "letter": "T",
+          "text": "Which value below is a possible value for point $S$ ?",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "89",
+      "question_text": "Devin prepares for a multi-day hike by packing his backpack with food, water, bedding, and emergency supplies. He tracks how many pounds of each'he's carrying and finds the ratio of their respective weights is $2: 3: 1: 4$. If the total weight of his supplies is 35 pounds, how many pounds of water is Devin carrying?\nA. 7\nB. 10.5\nC. 13.5\nD. 14",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "7",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "10.5",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "13.5",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "14",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "90",
+      "question_text": "Three students work together to make paper flowers to decorate a school dance. Mia takes 3 minutes to make one flower, Robinson takes 4 minutes, and Vessa takes 6 minutes. If all three students start at the same time and work continuously, how many flowers will Mia have made by, the time all three students are once again beginning a new flower at the same time?\nE. 3\nF. 4\nG. 12\nH. 24",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "3",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "12",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "24",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "91",
+      "question_text": "If $x=-3$, what is the value of $\\frac{1}{2}|2 x-2|$ ?\nA. -2\nB. 2\nC. 3\nD. 4",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "-2",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "2",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "3",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "4",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "92",
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-06.jpg?height=249&width=227&top_left_y=759&top_left_x=1358)\nCircle O above has a diameter of 6 , an area of $b$ square units, and a circumference of $c$ units. What is the value of $b+c$ ?\nE. $15 \\pi$\nF. $18 \\pi$\nG. $36 \\pi$\nH. $48 \\pi$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$15 \\pi$",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$18 \\pi$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$36 \\pi$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$48 \\pi$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "93",
+      "question_text": "A 19th-century express train could travel 186 miles in 3 hours. A modern bullet train can travel 315 miles in 1.5 hours. How much faster, in miles per hour, is the modern bullet train?\nA. 62 mph\nB. 129 mph\nC. 148 mph\nD. 210 mph",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "62 mph",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "129 mph",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "148 mph",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "210 mph",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "94",
+      "question_text": "Juan is practicing archery using a simple circular target with a radius of 18 inches. The target's bullseye has a circumference of $18 \\pi$ inches. What is the area of the portion of the target that is not part of the bullseye?\nE. $81 \\pi s q$ in\nF. $243 \\pi$ sq in\nG. $324 \\pi$ sq in\nH. $405 \\pi$ sq in",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$81 \\pi s q$ in",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$243 \\pi$ sq in",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$324 \\pi$ sq in",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$405 \\pi$ sq in",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "95",
+      "question_text": "Triangle $A B C$ above is an equilateral triangle with a height of 7 . If its perimeter is 24 , what is its area?\nA. 8\nB. 14\nC. 24\nD. 28",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "8",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "14",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "24",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "28",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "96",
+      "question_text": "A fish tank has a small leak such that, if it is not refilled, the amount of water left in the tank at the end of each week is 10\\% less than the amount at the beginning of that same week. If the fish tank is not refilled, what percent of the original amount of water will remain in the tank after two weeks?\nE. 19\\%\nF. $20 \\%$\nG. $81 \\%$\nH. 90\\%",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "19\\%",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$20 \\%$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$81 \\%$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "90\\%",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "97",
+      "question_text": "SANDWICH CHOICES\n| Sandwich | Number of Times <br> Ordered |\n| :--- | :---: |\n| Turkey Club | 42 |\n| BLT | 36 |\n| Hummus Veggie | 23 |\n| Roast Beef | 39 |\n\n\nThe table above shows the number of times that different sandwiches were ordered at a restaurant. Based on this information, what is the probability of a customer ordering a turkey club sandwich?\nA. $30 \\%$\nB. $35 \\%$\nC. $40 \\%$\nD. $42 \\%$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$30 \\%$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$35 \\%$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "$40 \\%$",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$42 \\%$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "98",
+      "question_text": "Jeremiah must type 70 pages. He wants to type $\\frac{1}{5}$ of the pages tomorrow morning, $\\frac{1}{7}$ of the remaining pages tomorrow afternoon, and the rest of the pages tomorrow evening. How many pages does Jeremiah intend to type tomorrow evening?\nE. 28\nF. 40\nG. 46\nH. 48",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "28",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "40",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "46",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "48",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "99",
+      "question_text": "What is the value of $\\frac{8(y+5)}{3(3 y+7)}$ if $y=3$ ?\nA. $\\frac{1}{3}$\nB. $\\frac{4}{3}$\nC. $\\frac{3}{2}$\nD. $\\frac{5}{3}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\frac{1}{3}$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$\\frac{4}{3}$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "$\\frac{3}{2}$",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$\\frac{5}{3}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "100",
+      "question_text": "The set of possible values of $r$ is $\\{5,8,14\\}$. What is the set of possible values for $q$ if $3 q=r+4$ ?\nE. $\\{2,3,5\\}$\nF. $\\{3,4,6\\}$\nG. $\\{5,8,14\\}$\nH. $\\{9,12,18\\}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$\\{2,3,5\\}$",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$\\{3,4,6\\}$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$\\{5,8,14\\}$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$\\{9,12,18\\}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "101",
+      "question_text": "If $n$ is an integer, which of the following must be odd?\nA. $n+1$\nB. $2 n+1$\nC. $3 n+2$\nD. $n^{2}$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$n+1$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$2 n+1$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "$3 n+2$",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$n^{2}$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "102",
+      "question_text": "When a number, $x$, is multiplied by 5 , the result is 8 less than the result of multiplying a number, $y$, by 3 . Which of the following equations correctly expresses the relationship between $x$ and $y$ ?\nE. $5 x=24 y$\nF. $5 x-8=3 y$\nG. $5 x+8=3 y$\nH. $5 x+3 y=8$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$5 x=24 y$",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$5 x-8=3 y$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$5 x+8=3 y$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$5 x+3 y=8$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "103",
+      "question_text": "If Tony bought $z$ trading cards and Jason bought 3 more than 5 times the number of trading cards Tony bought, what is the total number of trading cards they both bought?\nA. $4 z$\nB. $5 z$\nC. $5 z+3$\nD. $6 z+3$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$4 z$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$5 z$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "$5 z+3$",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$6 z+3$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "104",
+      "question_text": "| Number of Pets | Number of Students |\n| :---: | :---: |\n| 0 | 5 |\n| 1 | 3 |\n| 2 | 7 |\n| 3 | 6 |\n| 4 | 2 |\n| 5 | 1 |\n\nThere are 24 students in a class. The frequency table above shows the number of students in the class who have $0,1,2,3,4$, or 5 pets. What is the mean number of pets per student in this class?\nE. 1.5\nF. 2\nG. 2.5\nH. 4",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "1.5",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "2",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "2.5",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "4",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "105",
+      "question_text": "Today, Austin's age is $\\frac{1}{4}$ of Stephanie's age. In 4 years, Austin's age will be $\\frac{2}{5}$ of Stephanie's age. How old is Stephanie today?\nA. 4\nB. 6\nC. 16\nD. 24",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "6",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "16",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "24",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "106",
+      "question_text": "A square with a side length of 4 inches is divided into squares with side lengths of 1 inch. Three of the small squares are labeled A, 5 are labeled B, 4 are labeled $\\mathrm{C}, 2$ are labeled D , and the remainder are labeled E . If one small square is then chosen at random, what is the chance it's labeled E ?\nE. 1 in 8\nF. 3 in 16\nG. 1 in 4\nH. 1 in 2",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "1 in 8",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "3 in 16",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "1 in 4",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "1 in 2",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "107",
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-09.jpg?height=130&width=755&top_left_y=239&top_left_x=236)\nWhat is the distance from the midpoint of $P Q$ to the midpoint of RS in the number line above?\nA. 12\nB. 14\nC. 16\nD. 18",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "12",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "14",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "16",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "18",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "108",
+      "question_text": "Four consecutive even numbers have a sum of 28 . What is the largest of these numbers?\nE. 10\nF. 12\nG. 14\nH. 18",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "10",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "12",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "14",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "18",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "109",
+      "question_text": "Vincent ate $\\frac{1}{5}$ of a protein bar. Austin ate 3 times as much of the same protein bar as Vincent ate. What is the ratio of the amount of the protein bar both of them ate to the amount of the protein bar remaining?\nA. $1: 1$\nB. $1: 4$\nC. 4:5\nD. $4: 1$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "$1: 1$",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "$1: 4$",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "4:5",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "$4: 1$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "110",
+      "question_text": "What is the value of $10(c+3)+6(c-5)$ in terms of $d$ if $c=2 d$ ?\nE. $4 d$\nF. $8 d$\nG. $16 d$\nH. $32 d$",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "$4 d$",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "$8 d$",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "$16 d$",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "$32 d$",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "111",
+      "question_text": "The perimeter of a rectangle is 208 inches. The ratio of its length to its width is $5: 3$. What are the dimensions of this rectangle?\nA. 60 in by 44 in\nB. 65 in by 39 in\nC. 68 in by 36 in\nD. 72 in by 32 in",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "60 in by 44 in",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "65 in by 39 in",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "68 in by 36 in",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "72 in by 32 in",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "112",
+      "question_text": "A certain basket maker can make 150 baskets with 20 bundles of reed. Approximately how many bundles of reed would she need to make 250 baskets?\nE. 30\nE. 34\nG. 35\nH. 39",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "30",
+          "is_correct": false
+        },
+        {
+          "letter": "E",
+          "text": "34",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "35",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "39",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "113",
+      "question_text": "![](https://cdn.mathpix.com/cropped/2025_08_21_57bc84c4e13f2ba14ecdg-10.jpg?height=495&width=532&top_left_y=262&top_left_x=305)\nFive people are seated at a round table as shown above. If 52 cards are dealt to the five people beginning with Al and continuing clockwise (alphabetically), who gets the last card?\nA. Al\nB. Bo\nC. Cy\nD. Di",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "A",
+          "text": "Al",
+          "is_correct": false
+        },
+        {
+          "letter": "B",
+          "text": "Bo",
+          "is_correct": false
+        },
+        {
+          "letter": "C",
+          "text": "Cy",
+          "is_correct": false
+        },
+        {
+          "letter": "D",
+          "text": "Di",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    },
+    {
+      "question_number": "114",
+      "question_text": "A granola recipe requires $\\frac{3}{5}$ of an ounce of vanilla extract. How many batches of granola can be made using a package containing 60 ounces of vanilla extract?\nE. 36\nF. 48\nG. 80\nH. 100",
+      "has_options": true,
+      "options": [
+        {
+          "letter": "E",
+          "text": "36",
+          "is_correct": false
+        },
+        {
+          "letter": "F",
+          "text": "48",
+          "is_correct": false
+        },
+        {
+          "letter": "G",
+          "text": "80",
+          "is_correct": false
+        },
+        {
+          "letter": "H",
+          "text": "100",
+          "is_correct": false
+        }
+      ],
+      "original_format": "markdown",
+      "needs_mcq_generation": false,
+      "prompt_type": "ssat_question_generation"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+```
+TASK: Generate precise TikZ LaTeX code for each extracted image.
+
+REQUIREMENTS:
+✓ Mathematically accurate proportions and measurements
+✓ Clean, readable code structure with comments
+✓ Proper scaling and coordinate systems
+✓ All labels, dimensions, and annotations included
+✓ Grid lines where appropriate
+✓ Professional mathematical notation
+
+TEMPLATE STRUCTURE:
+\begin{tikzpicture}[scale=X]
+    % [Component description]
+    % [Drawing commands with coordinates]
+    % [Labels and annotations]
+\end{tikzpicture}
+
+QUALITY STANDARDS:
+- Use appropriate TikZ libraries (arrows, patterns, 3d, etc.)
+- Implement proper mathematical conventions
+- Ensure all text is readable and properly positioned
+- Include coordinate systems for graphs
+- Apply consistent styling throughout
+```

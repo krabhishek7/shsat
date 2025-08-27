@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-08-27T16:16:26.458131",
+  "model": "gpt-4o-mini",
+  "temperature": 0.1,
+  "attempt": 1,
+  "raw_response": "{\n  \"curriculum_classification\": {\n    \"subject\": \"Quantitative Math (SSAT Upper)\",\n    \"unit\": \"Geometry\",\n    \"topic\": \"Properties of Isosceles Triangles\",\n    \"difficulty\": \"moderate\",\n    \"reasoning\": \"The question involves understanding the properties of isosceles triangles and applying them to find the value of a variable, which requires a moderate level of geometric reasoning.\"\n  }\n}",
+  "response_length": 393,
+  "is_json": true
+}
